@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0fcf9832c86cfe4b8652ba172989c6f, type: 3}
+  m_Name: Cell_Dalian_South_B01
+  m_EditorClassIdentifier: PlantGame.Runtime::PlantGame.Runtime.Map.MapCellDefinition
+  cellId: dalian_south_B01
+  mapId: dalian_south
+  cellCode: B01
+  displayName: "\u5357\u4E2D\u533A B01"
+  gridPosition: {x: 0, y: 1}
+  altitudeMeters: 18
+  terrainType: 30
+  relics:
+  - relicType: 20
+    relicId: labor_park
+    displayName: "\u52B3\u52A8\u516C\u56ED"
+    isMainCell: 1
+  canGather: 1
+  allowedTools: []

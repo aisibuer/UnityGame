@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9d9d0b5a129aaa4ab55beb7bbc662e4, type: 3}
+  m_Name: GatherProfile_BasicSickle
+  m_EditorClassIdentifier: PlantGame.Runtime::PlantGame.Runtime.Explore.Gather.GatherToolHarvestProfile
+  tool: {fileID: 11400000, guid: f5165f4669825694bb2a74ec5d6b477d, type: 2}
+  miniGameType: 0
+  baseFuelCost: 1
+  resourceRules:
+  - resourceType: 10
+    canHarvest: 1
+    harvestEfficiencyMultiplier: 1
+    outputFormRules:
+    - outputForm: 30
+      weight: 850
+      qualityBonus: -0.05
+      intactFormChanceBonus: 0
+    - outputForm: 40
+      weight: 150
+      qualityBonus: -0.05
+      intactFormChanceBonus: 0
+  - resourceType: 40
+    canHarvest: 1
+    harvestEfficiencyMultiplier: 0.2
+    outputFormRules:
+    - outputForm: 20
+      weight: 100
+      qualityBonus: -0.1
+      intactFormChanceBonus: 0
+  - resourceType: 20
+    canHarvest: 1
+    harvestEfficiencyMultiplier: 0.25
+    outputFormRules:
+    - outputForm: 60
+      weight: 900
+      qualityBonus: -0.1
+      intactFormChanceBonus: 0
+    - outputForm: 70
+      weight: 100
+      qualityBonus: -0.1
+      intactFormChanceBonus: 0
+  - resourceType: 30
+    canHarvest: 0
+    harvestEfficiencyMultiplier: 0
+    outputFormRules:
+    - outputForm: 20
+      weight: 100
+      qualityBonus: -0.1
+      intactFormChanceBonus: 0

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9f539a6c1a589743865d7472b19288b, type: 3}
+  m_Name: GatherRatingHarvest_Default
+  m_EditorClassIdentifier: PlantGame.Runtime::PlantGame.Runtime.Explore.Gather.GatherRatingHarvestProfile
+  ratingModifiers:
+  - rating: 10
+    harvestPercent: 0.2
+    takeAtLeastOneIfAvailable: 1
+    qualityBonus: -0.15
+    minimumQuality: 10
+    rareOutputFormWeightMultiplier: 0.6
+    intactFormChanceBonus: 0
+  - rating: 20
+    harvestPercent: 0.35
+    takeAtLeastOneIfAvailable: 1
+    qualityBonus: -0.05
+    minimumQuality: 20
+    rareOutputFormWeightMultiplier: 0.9
+    intactFormChanceBonus: 0.01
+  - rating: 30
+    harvestPercent: 0.5
+    takeAtLeastOneIfAvailable: 1
+    qualityBonus: 0.05
+    minimumQuality: 20
+    rareOutputFormWeightMultiplier: 1.2
+    intactFormChanceBonus: 0.02
+  - rating: 40
+    harvestPercent: 0.7
+    takeAtLeastOneIfAvailable: 1
+    qualityBonus: 0.15
+    minimumQuality: 30
+    rareOutputFormWeightMultiplier: 1.8
+    intactFormChanceBonus: 0.04
+  - rating: 50
+    harvestPercent: 0.9
+    takeAtLeastOneIfAvailable: 1
+    qualityBonus: 0.25
+    minimumQuality: 40
+    rareOutputFormWeightMultiplier: 2.6
+    intactFormChanceBonus: 0.08

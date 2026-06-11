@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f477a0fc041635349a4487fb8217068e, type: 3}
+  m_Name: GatherOutputItemMapping_Default
+  m_EditorClassIdentifier: PlantGame.Runtime::PlantGame.Runtime.Explore.Gather.GatherOutputItemMappingProfile
+  mappingRules:
+  - resourceType: 10
+    resourceId: rose_double_delight
+    outputForm: 30
+    minimumQuality: 10
+    itemDefinition: {fileID: 11400000, guid: a1030bb8f9e9f464dbb08225dcae77b5, type: 2}
+    priority: 0
+  - resourceType: 10
+    resourceId: rose_double_delight
+    outputForm: 40
+    minimumQuality: 10
+    itemDefinition: {fileID: 11400000, guid: a1030bb8f9e9f464dbb08225dcae77b5, type: 2}
+    priority: 0
+  - resourceType: 10
+    resourceId: rose_double_delight
+    outputForm: 50
+    minimumQuality: 10
+    itemDefinition: {fileID: 11400000, guid: a1030bb8f9e9f464dbb08225dcae77b5, type: 2}
+    priority: 0
+  - resourceType: 40
+    resourceId: trash_common
+    outputForm: 20
+    minimumQuality: 10
+    itemDefinition: {fileID: 11400000, guid: b19fbe284af9c3040aa0238e24ddf91c, type: 2}
+    priority: 0

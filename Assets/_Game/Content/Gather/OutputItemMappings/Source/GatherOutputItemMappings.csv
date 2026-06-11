@@ -1,0 +1,5 @@
+resourceType,resourceId,outputForm,minimumQuality,itemId,priority
+Plant,rose_double_delight,PlantCutting,Damaged,item_rose_double_delight,0
+Plant,rose_double_delight,BuddedCutting,Damaged,item_rose_double_delight,0
+Plant,rose_double_delight,WholePlant,Damaged,item_rose_double_delight,0
+Impurity,trash_common,Impurity,Damaged,trash_common,0

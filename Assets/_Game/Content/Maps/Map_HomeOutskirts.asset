@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da19f01951cdd4944abfc07b21bfb370, type: 3}
+  m_Name: Map_HomeOutskirts
+  m_EditorClassIdentifier: PlantGame.Runtime::PlantGame.Data.MapDefinition
+  id: map_home_outskirts
+  displayNameKey: ' map.home_outskirts.name'
+  icon: {fileID: 0}
+  region: {fileID: 11400000, guid: fb7d12b964861114791d48382ad4532a, type: 2}
+  width: 10
+  height: 10
+  availablePlants:
+  - {fileID: 11400000, guid: a832597305afbbc448ce40213d5787d6, type: 2}
+  recommendedTools:
+  - {fileID: 11400000, guid: 9f3e896439c62c142abd67d45411f865, type: 2}
+  - {fileID: 11400000, guid: f5165f4669825694bb2a74ec5d6b477d, type: 2}

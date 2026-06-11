@@ -1,0 +1,4 @@
+cellId,mapId,cellCode,displayName,gridX,gridY,altitudeMeters,terrainType,relicType,relicId,relicName,isMainRelic,canGather,allowedToolIds
+dalian_south_A01,dalian_south,A01,南中区 A01,0,0,15,UrbanRuins,None,,,false,true,
+dalian_south_A02,dalian_south,A02,南中区 A02,1,0,12,Road,None,,,false,true,
+dalian_south_B01,dalian_south,B01,南中区 B01,0,1,18,Park,ParkFacility,labor_park,劳动公园,true,true,

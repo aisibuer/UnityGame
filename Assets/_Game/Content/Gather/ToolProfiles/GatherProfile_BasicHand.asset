@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9d9d0b5a129aaa4ab55beb7bbc662e4, type: 3}
+  m_Name: GatherProfile_BasicHand
+  m_EditorClassIdentifier: PlantGame.Runtime::PlantGame.Runtime.Explore.Gather.GatherToolHarvestProfile
+  tool: {fileID: 11400000, guid: dbb0c83daf6e06b4ebf9fba9c9381e42, type: 2}
+  miniGameType: 0
+  baseFuelCost: 1
+  resourceRules:
+  - resourceType: 10
+    canHarvest: 1
+    harvestEfficiencyMultiplier: 0.25
+    outputFormRules:
+    - outputForm: 30
+      weight: 100
+      qualityBonus: -0.05
+      intactFormChanceBonus: 0
+  - resourceType: 40
+    canHarvest: 1
+    harvestEfficiencyMultiplier: 0.15
+    outputFormRules:
+    - outputForm: 20
+      weight: 100
+      qualityBonus: -0.1
+      intactFormChanceBonus: 0
